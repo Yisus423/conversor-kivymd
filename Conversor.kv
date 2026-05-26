@@ -1,48 +1,57 @@
 MDScreen:
-    
+    md_bg_color: self.theme_cls.backgroundColor
     MDBoxLayout:
-        orientation: 'vertical'
-        padding: "25dp"
-        spacing: "20dp"
-        
-        MDLabel:
-            text: "conversor"
-            font_style: "Display"
-            halign:"center"
-        
-        MDSegmentedButton:
+        orientation: "vertical"
+        MDTopAppBar:
+            type: "small"
+            MDTopAppBarTrailingButtonContainer:
+                MDActionTopAppBarButton:
+                    icon: "brightness-6"
+                    on_release: app.switch_theme()
+    
+        MDBoxLayout:
+            orientation: 'vertical'
+            padding: "25dp"
+            spacing: "20dp"
+            
+            MDLabel:
+                text: "conversor"
+                font_style: "Display"
+                halign:"center"
+            
+            MDSegmentedButton:
 
-            MDSegmentedButtonItem:
-                
-                MDSegmentButtonIcon:
-                    icon: "currency-eur"
-                
-                MDSegmentButtonLabel:
-                    text:"euro"
+                MDSegmentedButtonItem:
+                    
+                    MDSegmentButtonIcon:
+                        icon: "currency-eur"
+                    
+                    MDSegmentButtonLabel:
+                        text:"euro"
 
-            MDSegmentedButtonItem:
-                active: True
-                
-                MDSegmentButtonIcon:
-                    icon: "currency-usd"
-                
-                MDSegmentButtonLabel:
-                    text:"dolar"
+                MDSegmentedButtonItem:
+                    active: True
+                    
+                    MDSegmentButtonIcon:
+                        icon: "currency-usd"
+                    
+                    MDSegmentButtonLabel:
+                        text:"dolar"
 
-            MDSegmentedButtonItem:
+                MDSegmentedButtonItem:
 
-                MDSegmentButtonIcon:
-                    icon: "currency-btc"
-                
-                MDSegmentButtonLabel:
-                    text:"USDT"
-        
-        MDTextField:
-            mode: "outlined"
-            MDTextFieldHintText:
-                text: "$"
+                    MDSegmentButtonIcon:
+                        icon: "currency-btc"
+                    
+                    MDSegmentButtonLabel:
+                        text:"USDT"
+            
+            MDTextField:
+                mode: "outlined"
+                MDTextFieldHintText:
+                    text: "$"
 
-        MDTextField:
-            mode: "outlined"
-            MDTextFieldHintText:
-                text: "Bs"
+            MDTextField:
+                mode: "outlined"
+                MDTextFieldHintText:
+                    text: "Bs"
