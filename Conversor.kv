@@ -45,13 +45,29 @@ MDScreen:
                     
                     MDSegmentButtonLabel:
                         text:"USDT"
-            
+            # Campo de las divisas (Euro/dolar/USDT)
             MDTextField:
                 mode: "outlined"
-                MDTextFieldHintText:
-                    text: "$"
+                
+                MDTextFieldLeadingIcon:
+                    icon: "cash"
 
+                MDTextFieldHintText:
+                    text: "Divisas"
+
+                MDTextFieldTrailingIcon:
+                    icon: "content-copy"
+
+            # Campo de los Bolívares
             MDTextField:
                 mode: "outlined"
+                
+                MDTextFieldLeadingIcon:
+                    icon: "wallet"
+
                 MDTextFieldHintText:
-                    text: "Bs"
+                    text: "Bolívares"
+                
+                MDTextFieldTrailingIcon:
+                    icon: "content-copy"
+
