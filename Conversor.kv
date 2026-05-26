@@ -1,42 +1,48 @@
 MDScreen:
-  MDBoxLayout:
-    orientation: 'vertical'
-    padding: "25dp"
-    spacing: "20dp"
-    MDLabel:
-      text: "conversor"
-      font_style: "Display"
-      halign:"center"
-    MDSegmentedButton:
+    
+    MDBoxLayout:
+        orientation: 'vertical'
+        padding: "25dp"
+        spacing: "20dp"
+        
+        MDLabel:
+            text: "conversor"
+            font_style: "Display"
+            halign:"center"
+        
+        MDSegmentedButton:
 
-      MDSegmentedButtonItem:
-        MDSegmentButtonIcon:
-          icon: "currency-eur"
-        MDSegmentButtonLabel:
-          text:"euro"
+            MDSegmentedButtonItem:
+                
+                MDSegmentButtonIcon:
+                    icon: "currency-eur"
+                
+                MDSegmentButtonLabel:
+                    text:"euro"
 
+            MDSegmentedButtonItem:
+                active: True
+                
+                MDSegmentButtonIcon:
+                    icon: "currency-usd"
+                
+                MDSegmentButtonLabel:
+                    text:"dolar"
 
-      MDSegmentedButtonItem:
-        active: True
-        MDSegmentButtonIcon:
-          icon: "currency-usd"
-        MDSegmentButtonLabel:
-          text:"dolar"
+            MDSegmentedButtonItem:
 
+                MDSegmentButtonIcon:
+                    icon: "currency-btc"
+                
+                MDSegmentButtonLabel:
+                    text:"USDT"
+        
+        MDTextField:
+            mode: "outlined"
+            MDTextFieldHintText:
+                text: "$"
 
-      MDSegmentedButtonItem:
-        MDSegmentButtonIcon:
-          icon: "currency-btc"
-        MDSegmentButtonLabel:
-          text:"USDT"
-
-
-    MDTextField:
-      mode: "outlined"
-      MDTextFieldHintText:
-        text: "$"
-
-    MDTextField:
-      mode: "outlined"
-      MDTextFieldHintText:
-        text: "Bs"
+        MDTextField:
+            mode: "outlined"
+            MDTextFieldHintText:
+                text: "Bs"
