@@ -47,7 +47,9 @@ MDScreen:
                         text:"USDT"
             # Campo de las divisas (Euro/dolar/USDT)
             MDTextField:
+                id: input_divisa
                 mode: "outlined"
+                on_text: app.realizar_conversion(self, self.text, True)
                 
                 MDTextFieldLeadingIcon:
                     icon: "cash"
@@ -60,7 +62,9 @@ MDScreen:
 
             # Campo de los Bolívares
             MDTextField:
+                id: input_bolivares
                 mode: "outlined"
+                on_text: app.realizar_conversion(self, self.text, False)
                 
                 MDTextFieldLeadingIcon:
                     icon: "wallet"
